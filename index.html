@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 10 - Tabs</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+
+<body>
+
+    <div class="tabs-container">
+
+        <div class="tabs">
+            <button class="tab active" data-tab="tab1">Primera pestaña</button>
+            <button class="tab" data-tab="tab2">Segunda pestaña</button>
+            <button class="tab" data-tab="tab3">Tercera pestaña</button>
+            <button class="tab" data-tab="tab4">Cuarta pestaña</button>
+        </div>
+
+        <p class="description">
+            Al hacer clic en cada pestaña, se debe ocultar el contenido de la otra pestaña y mostrar el contenido de la
+            pestaña seleccionada. Por defecto, se habilita la primera pestaña.
+        </p>
+
+        <div class="tab-content active" id="tab1">
+            <div class="content-box">
+                El contenido de la primera pestaña se mostrará aquí.
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab2">
+            <div class="content-box">
+                El contenido de la segunda pestaña se mostrará aquí.
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab3">
+            <div class="content-box">
+                El contenido de la tercera pestaña se mostrará aquí.
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab4">
+            <div class="content-box">
+                El contenido de la cuarta pestaña se mostrará aquí.
+            </div>
+        </div>
+
+        <p class="footer-text">
+            Add some dummy content or just add a simple text showing the tab
+        </p>
+
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+
+</html>
